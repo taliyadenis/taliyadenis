@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Taliya (she/her)!
+
+🎓 Computer Engineering student at the University of Florida 🐊
+
+📚 Minors in Sales Engineering and French & Francophone Studies
+
+I'm interested in the intersection of technology and business.
+
+## Currently Working On... 📝
+
+- **Budgetd**, a budgeting and finance web application
+- Exploring backend development and relational databases
+- Improving my UI/UX skills
+
+## Languages & Technologies ⌨️
+
+**Languages:** Python, SQL, PowerShell, C++
+
+**Frameworks & Libraries:** FastAPI, Pydantic, SQLAlchemy, Psycopg
+
+**Databases:** PostgreSQL
+
+## Let's Connect! 🖇️
+
+[LinkedIn](https://linkedin.com/in/taliya-denis)
 
 <!--
 **taliyadenis/taliyadenis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->

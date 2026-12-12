@@ -1,8 +1,8 @@
-# Hi, I'm Taliya (she/her)!
+# Hi, I'm Taliya!
 
-🎓 Computer Engineering student at the University of Florida 🐊
+- Computer Engineering @ University of Florida 🐊
 
-📚 Minors in Sales Engineering and French & Francophone Studies
+- Minors in Sales Engineering and French & Francophone Studies
 
 I'm interested in the intersection of technology and business.
 
